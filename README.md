@@ -1,3 +1,6 @@
+🟢 **Open to full-time software engineering roles, contract work, and paid open-source bounties.**
+
+
 **Open-source collaborations and apps**
 - <details><summary><a href="https://github.com/vllm-project/vllm">vLLM</a> (<b>97K+ ⭐</b>) — 10 commits merged to <code>main</code>, in the top ~9% of its ~3,700 contributors</summary>
 
